@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-17
+
+### Homepage
+
+- **Aspen partners videos**: Removed the Walla Walla County video. The Whitman County video is now centered on its own at 640px wide on desktop (full width on phones). When more partner videos are added, the section automatically goes back to side-by-side. (Edit by Joey)
+
 ## 2026-10-12
 
 ### FAQ
