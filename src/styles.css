@@ -409,6 +409,12 @@ nav {
   display: flex;
   flex-wrap: wrap;
   gap: var(--padding);
+  justify-content: center;
+}
+
+/* A lone partner video stays a comfortable size instead of filling the row */
+.video:only-child {
+  max-width: 40rem;
 }
 
 .video {
