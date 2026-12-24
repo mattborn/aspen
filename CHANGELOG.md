@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24
+
+### Homepage
+
+- **Aspen partners videos**: Added the Rosebud County, Montana video (https://www.youtube.com/watch?v=tY4oGhntmEs) to the left of the Whitman County video, with the caption “Rosebud County Jail — Forsyth, Montana”. The two sit side by side on desktop and stack on phones. (Edit by Joey)
+
 ## 2026-12-17
 
 ### Homepage
